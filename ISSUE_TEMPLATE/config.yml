@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 KSP2 Modding Society Discord
+    url: https://discord.gg/8yq8d5VGQR
+    about: Chat with the team and get answers about KSP2 Redux here — the fastest way to get help.
+  - name: 📚 Support guide
+    url: https://github.com/KSP2Redux/.github/blob/main/SUPPORT.md
+    about: Where to go for installation help, documentation, and troubleshooting.

@@ -1,0 +1,61 @@
+name: 🐛 Bug report
+description: Report something that isn't working correctly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! For Redux itself, the **in-game bug reporter** (`Ctrl+B`) is preferred — it automatically attaches logs, a screenshot, and your save file.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: stock
+    attributes:
+      label: Does this issue also happen in the stock game?
+      options:
+        - "No — only with Redux"
+        - "Yes — also happens in stock KSP2"
+        - "Not applicable / not tested"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version of the project you're reporting against.
+      placeholder: e.g. 0.2.3.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: OS / hardware
+      description: Only if you think it may be relevant.
+      placeholder: e.g. Windows 11, RTX 3070
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Logs, screenshots, and other attachments
+      description: Attach any relevant logs, screenshots, videos, save files, or craft files — they help us immensely.
